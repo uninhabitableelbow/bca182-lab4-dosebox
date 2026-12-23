@@ -1,0 +1,30 @@
+{
+  "label": "KNOCKED",
+  "session": "s02",
+  "split": "train",
+  "trial": "t1",
+  "participant": "P1",
+  "location": "bedroom",
+  "notes": "board on lid, tape hinge, dark room, towel",
+  "recorded": "2026-12-23T07:08:43",
+  "seconds_requested": 70.0,
+  "samples": 3502,
+  "sequence_gaps": 0,
+  "missing_samples": 0,
+  "imu_failed_samples": 0,
+  "stream_stalled": false,
+  "board_messages": [
+    "[ 953623] > capture on",
+    "[ 953625] #CAP,start,fs=50,cols=seq,t_ms,ax,ay,az,gx,gy,gz,lux,ps,flags",
+    "[ 962963] state CARRIED -> KNOCKED (p=0.95, MLP; baseline says KNOCKED)",
+    "[ 963463] state KNOCKED -> RESTING (p=0.36, MLP; baseline says KNOCKED)",
+    "[ 964963] state RESTING -> CARRIED (p=1.00, MLP; baseline says LID_OPEN)",
+    "[ 990963] state CARRIED -> KNOCKED (p=0.77, MLP; baseline says KNOCKED)",
+    "[ 991463] state KNOCKED -> CARRIED (p=0.62, MLP; baseline says KNOCKED)",
+    "[ 996463] state CARRIED -> KNOCKED (p=0.81, MLP; baseline says KNOCKED)",
+    "[ 996963] state KNOCKED -> RESTING (p=0.51, MLP; baseline says KNOCKED)",
+    "[ 997463] state RESTING -> KNOCKED (p=1.00, MLP; baseline says KNOCKED)",
+    "[ 998963] state KNOCKED -> CARRIED (p=0.94, MLP; baseline says KNOCKED)"
+  ],
+  "source": "RT-Spark board (capture mode, 50 Hz)"
+}

@@ -1,0 +1,4 @@
+session,split,date,participant,location,notes
+s01,train,2026-12-23,P1,desk,"board on lid, tape hinge"
+s02,train,2026-12-23,P1,bedroom,"board on lid, tape hinge"
+s03,test,2026-12-23,P2,kitchen,"board on lid, tape hinge"

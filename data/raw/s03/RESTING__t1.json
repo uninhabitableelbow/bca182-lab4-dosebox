@@ -1,0 +1,21 @@
+{
+  "label": "RESTING",
+  "session": "s03",
+  "split": "test",
+  "trial": "t1",
+  "participant": "P2",
+  "location": "kitchen",
+  "notes": "board on lid, tape hinge",
+  "recorded": "2026-12-23T07:10:50",
+  "seconds_requested": 70.0,
+  "samples": 3509,
+  "sequence_gaps": 0,
+  "missing_samples": 0,
+  "imu_failed_samples": 0,
+  "stream_stalled": false,
+  "board_messages": [
+    "[1080843] > capture on",
+    "[1080845] #CAP,start,fs=50,cols=seq,t_ms,ax,ay,az,gx,gy,gz,lux,ps,flags"
+  ],
+  "source": "RT-Spark board (capture mode, 50 Hz)"
+}

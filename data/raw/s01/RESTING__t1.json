@@ -1,0 +1,21 @@
+{
+  "label": "RESTING",
+  "session": "s01",
+  "split": "train",
+  "trial": "t1",
+  "participant": "P1",
+  "location": "desk",
+  "notes": "board taped on box lid",
+  "recorded": "2026-12-23T06:32:51",
+  "seconds_requested": 70.0,
+  "samples": 3505,
+  "sequence_gaps": 0,
+  "missing_samples": 0,
+  "imu_failed_samples": 0,
+  "board_messages": [
+    "[1346463] state CARRIED -> RESTING (p=0.92, MLP; baseline says CARRIED)",
+    "[1348054] > capture on",
+    "[1348056] #CAP,start,fs=50,cols=seq,t_ms,ax,ay,az,gx,gy,gz,lux,ps,flags"
+  ],
+  "source": "RT-Spark board (capture mode, 50 Hz)"
+}
