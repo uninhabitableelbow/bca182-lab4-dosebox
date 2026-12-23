@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| Name | ______________________ |
-| Subject/Section | BCA182 / ______ |
+| Name | Kevin Christian B. Villareal |
+| Subject/Section | BCA182 / B187 |
 | Date | 2026-12-23 |
-| Repository | https://github.com/______/bca182-lab4-dosebox |
+| Repository | https://github.com/uninhabitableelbow/bca182-lab4-dosebox |
 
 > Every measurement in this report was taken on my RT-Spark board. The logs and CSV files they come
 > from are in `docs/evidence/` and `ml/results/`. Where a target was not met, the report says so.
