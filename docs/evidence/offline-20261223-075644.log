@@ -1,0 +1,337 @@
+### pc> status
+[2087048] > status
+[2087050] DoseBox lab4-1.0  mode RUN  uptime 2087 s  reset cause: reset button / ST-LINK
+[2087058] model mlp16-1f2ed746
+[2087064] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.85 0.04 0.09 0.02]
+[2087072] IMU ok acc [-0.023 -0.054 1.019] g gyro [0.001 0.001 -0.001] rad/s | light 8.1 lux prox 13 | 31.61 C 74.0 %RH
+[2087092] RTC 2026-12-23 07:56:43 (LSE, set)  flash ok  log flash  microSD none
+[2087099] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[2087109] dose: No dose times set
+### pc> wifi off
+[2088566] > wifi off
+[2088568] Wi-Fi disabled (offline test: inference and alerts continue) - note: no wifi_config.h, the firmware is offline anyway
+### pc> verbose on
+[2090067] > verbose on
+[2090963] infer #4176: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2091963] infer #4178: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2092963] infer #4180: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2093963] infer #4182: MLP RESTING 0.88 [0.88 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2094963] infer #4184: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2095963] infer #4186: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2096963] infer #4188: MLP RESTING 0.84 [0.84 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2097963] infer #4190: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2098963] infer #4192: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2099963] infer #4194: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2100963] infer #4196: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2101963] infer #4198: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2102963] infer #4200: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2103963] infer #4202: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2104963] infer #4204: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2105963] infer #4206: MLP RESTING 0.85 [0.85 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2106963] infer #4208: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2107963] infer #4210: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2108963] infer #4212: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2109963] infer #4214: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2110963] infer #4216: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2111963] infer #4218: MLP RESTING 0.81 [0.81 0.04 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2112963] infer #4220: MLP RESTING 0.70 [0.70 0.06 0.19 0.06] base RESTING | feat 424 us, mlp 52.8 us
+[2113963] infer #4222: MLP RESTING 0.75 [0.75 0.07 0.13 0.05] base CARRIED | feat 424 us, mlp 52.8 us
+[2114963] infer #4224: MLP RESTING 0.80 [0.80 0.05 0.12 0.03] base RESTING | feat 424 us, mlp 52.9 us
+[2115963] infer #4226: MLP RESTING 0.87 [0.87 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2116963] infer #4228: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2117963] infer #4230: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2118963] infer #4232: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2119963] infer #4234: MLP RESTING 0.85 [0.85 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2120963] infer #4236: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2121963] infer #4238: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2122963] infer #4240: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.6 us
+[2123963] infer #4242: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2124963] infer #4244: MLP RESTING 0.87 [0.87 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2125963] infer #4246: MLP RESTING 0.81 [0.81 0.03 0.15 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2126963] infer #4248: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2127963] infer #4250: MLP RESTING 0.81 [0.81 0.04 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2128963] infer #4252: MLP RESTING 0.82 [0.82 0.04 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2129963] infer #4254: MLP RESTING 0.82 [0.82 0.04 0.12 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2130963] infer #4256: MLP RESTING 0.85 [0.85 0.04 0.08 0.03] base RESTING | feat 424 us, mlp 52.9 us
+[2131963] infer #4258: MLP RESTING 0.87 [0.87 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2132963] infer #4260: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2133963] infer #4262: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2134963] infer #4264: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2135963] infer #4266: MLP RESTING 0.80 [0.80 0.04 0.12 0.03] base RESTING | feat 424 us, mlp 52.8 us
+[2136963] infer #4268: MLP RESTING 0.80 [0.80 0.04 0.13 0.03] base RESTING | feat 424 us, mlp 52.8 us
+[2137963] infer #4270: MLP RESTING 0.84 [0.84 0.04 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2138963] infer #4272: MLP RESTING 0.80 [0.80 0.03 0.16 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2139963] infer #4274: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2140963] infer #4276: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2141963] infer #4278: MLP RESTING 0.86 [0.86 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2142963] infer #4280: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2143963] infer #4282: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2144963] infer #4284: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2145963] infer #4286: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2146963] infer #4288: MLP RESTING 0.84 [0.84 0.04 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2147963] infer #4290: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2148963] infer #4292: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 53.0 us
+[2149963] infer #4294: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2150963] infer #4296: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2151963] infer #4298: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2152963] infer #4300: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2153963] infer #4302: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2154963] infer #4304: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2155963] infer #4306: MLP RESTING 0.88 [0.88 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2156963] infer #4308: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2157963] infer #4310: MLP RESTING 0.87 [0.87 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2158963] infer #4312: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2159963] infer #4314: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2160963] infer #4316: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2161963] infer #4318: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2162963] infer #4320: MLP RESTING 0.86 [0.86 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2163963] infer #4322: MLP RESTING 0.86 [0.86 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2164963] infer #4324: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2165963] infer #4326: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2166963] infer #4328: MLP RESTING 0.86 [0.86 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2167963] infer #4330: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2168963] infer #4332: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2169963] infer #4334: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2170963] infer #4336: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2171963] infer #4338: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2172963] infer #4340: MLP RESTING 0.84 [0.84 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2173963] infer #4342: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2174963] infer #4344: MLP RESTING 0.87 [0.87 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2175963] infer #4346: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2176963] infer #4348: MLP RESTING 0.83 [0.83 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2177963] infer #4350: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2178963] infer #4352: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2179963] infer #4354: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2180963] infer #4356: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2181963] infer #4358: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2182963] infer #4360: MLP RESTING 0.88 [0.88 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2183963] infer #4362: MLP RESTING 0.89 [0.89 0.03 0.06 0.02] base RESTING | feat 424 us, mlp 53.0 us
+[2184963] infer #4364: MLP RESTING 0.88 [0.88 0.03 0.07 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2185963] infer #4366: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2186963] infer #4368: MLP RESTING 0.83 [0.83 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2187963] infer #4370: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2188963] infer #4372: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2189963] infer #4374: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2190963] infer #4376: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2191963] infer #4378: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2192963] infer #4380: MLP RESTING 0.84 [0.84 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2193963] infer #4382: MLP RESTING 0.87 [0.87 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2194963] infer #4384: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2195963] infer #4386: MLP RESTING 0.82 [0.82 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2196963] infer #4388: MLP RESTING 0.81 [0.81 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2197963] infer #4390: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2198963] infer #4392: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2199963] infer #4394: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2200963] infer #4396: MLP RESTING 0.78 [0.78 0.05 0.15 0.03] base RESTING | feat 424 us, mlp 52.8 us
+[2201963] infer #4398: MLP RESTING 0.83 [0.83 0.06 0.08 0.03] base RESTING | feat 424 us, mlp 52.9 us
+[2202963] infer #4400: MLP RESTING 0.88 [0.88 0.04 0.06 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2203963] infer #4402: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2204963] infer #4404: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2205963] infer #4406: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2206963] infer #4408: MLP RESTING 0.86 [0.86 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2207963] infer #4410: MLP RESTING 0.86 [0.86 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2208963] infer #4412: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2209963] infer #4414: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2210963] infer #4416: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2211963] infer #4418: MLP RESTING 0.83 [0.83 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2212963] infer #4420: MLP RESTING 0.85 [0.85 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2213963] infer #4422: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2214963] infer #4424: MLP RESTING 0.87 [0.87 0.03 0.07 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2215963] infer #4426: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2216963] infer #4428: MLP RESTING 0.82 [0.82 0.03 0.14 0.01] base RESTING | feat 424 us, mlp 52.8 us
+[2217963] infer #4430: MLP RESTING 0.82 [0.82 0.03 0.14 0.01] base RESTING | feat 424 us, mlp 52.8 us
+[2218963] infer #4432: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2219963] infer #4434: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2220963] infer #4436: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2221963] infer #4438: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2222963] infer #4440: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2223963] infer #4442: MLP RESTING 0.86 [0.86 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2224963] infer #4444: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2225963] infer #4446: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2226963] infer #4448: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2227963] infer #4450: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2228963] infer #4452: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2229963] infer #4454: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2230963] infer #4456: MLP RESTING 0.81 [0.81 0.05 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2231963] infer #4458: MLP RESTING 0.81 [0.81 0.04 0.13 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2232963] infer #4460: MLP RESTING 0.84 [0.84 0.03 0.12 0.01] base RESTING | feat 424 us, mlp 52.8 us
+[2233963] infer #4462: MLP RESTING 0.84 [0.84 0.03 0.11 0.01] base RESTING | feat 424 us, mlp 52.8 us
+[2234963] infer #4464: MLP RESTING 0.85 [0.85 0.03 0.11 0.01] base RESTING | feat 424 us, mlp 52.7 us
+[2235963] infer #4466: MLP RESTING 0.80 [0.80 0.03 0.16 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2236963] infer #4468: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2237963] infer #4470: MLP RESTING 0.80 [0.80 0.03 0.16 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2238963] infer #4472: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2239963] infer #4474: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2240963] infer #4476: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2241963] infer #4478: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2242963] infer #4480: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2243963] infer #4482: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2244963] infer #4484: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2245963] infer #4486: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2246963] infer #4488: MLP RESTING 0.84 [0.84 0.04 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2247963] infer #4490: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2248963] infer #4492: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2249963] infer #4494: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 53.0 us
+[2250963] infer #4496: MLP RESTING 0.84 [0.84 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2251963] infer #4498: MLP RESTING 0.83 [0.83 0.03 0.12 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2252963] infer #4500: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2253963] infer #4502: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2254963] infer #4504: MLP RESTING 0.85 [0.85 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2255963] infer #4506: MLP RESTING 0.83 [0.83 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2256963] infer #4508: MLP RESTING 0.83 [0.83 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2257963] infer #4510: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2258963] infer #4512: MLP RESTING 0.87 [0.87 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2259963] infer #4514: MLP RESTING 0.86 [0.86 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2260963] infer #4516: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2261963] infer #4518: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2262963] infer #4520: MLP RESTING 0.84 [0.84 0.04 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2263963] infer #4522: MLP RESTING 0.80 [0.80 0.04 0.15 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2264963] infer #4524: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2265963] infer #4526: MLP RESTING 0.82 [0.82 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2266963] infer #4528: MLP RESTING 0.80 [0.80 0.03 0.15 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2267963] infer #4530: MLP RESTING 0.81 [0.81 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2268963] infer #4532: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2269963] infer #4534: MLP RESTING 0.81 [0.81 0.03 0.15 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2270963] infer #4536: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2271963] infer #4538: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2272963] infer #4540: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2273963] infer #4542: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2274963] infer #4544: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2275963] infer #4546: MLP RESTING 0.84 [0.84 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2276963] infer #4548: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2277963] infer #4550: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2278963] infer #4552: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2279963] infer #4554: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2280963] infer #4556: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2281963] infer #4558: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2282963] infer #4560: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2283963] infer #4562: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2284963] infer #4564: MLP RESTING 0.87 [0.87 0.03 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2285963] infer #4566: MLP RESTING 0.87 [0.87 0.03 0.07 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2286963] infer #4568: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2287963] infer #4570: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2288963] infer #4572: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2289963] infer #4574: MLP RESTING 0.83 [0.83 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2290963] infer #4576: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2291963] infer #4578: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2292963] infer #4580: MLP RESTING 0.89 [0.89 0.04 0.06 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2293963] infer #4582: MLP RESTING 0.88 [0.88 0.03 0.07 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2294963] infer #4584: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2295963] infer #4586: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2296963] infer #4588: MLP RESTING 0.85 [0.85 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2297963] infer #4590: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2298963] infer #4592: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2299963] infer #4594: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2300963] infer #4596: MLP RESTING 0.83 [0.83 0.03 0.13 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2301963] infer #4598: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2302963] infer #4600: MLP RESTING 0.87 [0.87 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2303963] infer #4602: MLP RESTING 0.88 [0.88 0.04 0.06 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2304963] infer #4604: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2305963] infer #4606: MLP RESTING 0.83 [0.83 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2306963] infer #4608: MLP RESTING 0.85 [0.85 0.04 0.10 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2307963] infer #4610: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2308963] infer #4612: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2309963] infer #4614: MLP RESTING 0.87 [0.87 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2310963] infer #4616: MLP RESTING 0.85 [0.85 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2311963] infer #4618: MLP RESTING 0.86 [0.86 0.04 0.09 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2312963] infer #4620: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2313963] infer #4622: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2314963] infer #4624: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 424 us, mlp 52.6 us
+[2315963] infer #4626: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2316963] infer #4628: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2317963] infer #4630: MLP RESTING 0.87 [0.87 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2318963] infer #4632: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2319963] infer #4634: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2320963] infer #4636: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2321963] infer #4638: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2322963] infer #4640: MLP RESTING 0.86 [0.86 0.04 0.08 0.01] base RESTING | feat 424 us, mlp 52.8 us
+[2323963] infer #4642: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2324963] infer #4644: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2325963] infer #4646: MLP RESTING 0.88 [0.88 0.04 0.06 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2326963] infer #4648: MLP RESTING 0.89 [0.89 0.04 0.06 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2327963] infer #4650: MLP RESTING 0.79 [0.79 0.03 0.17 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2328963] infer #4652: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2329963] infer #4654: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2330963] infer #4656: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2331963] infer #4658: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2332963] infer #4660: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2333963] infer #4662: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2334963] infer #4664: MLP RESTING 0.81 [0.81 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2335963] infer #4666: MLP RESTING 0.84 [0.84 0.03 0.11 0.01] base RESTING | feat 424 us, mlp 52.8 us
+[2336963] infer #4668: MLP RESTING 0.81 [0.81 0.04 0.14 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2337963] infer #4670: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2338963] infer #4672: MLP RESTING 0.86 [0.86 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2339963] infer #4674: MLP RESTING 0.75 [0.75 0.03 0.20 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2340963] infer #4676: MLP RESTING 0.82 [0.82 0.04 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2341963] infer #4678: MLP RESTING 0.82 [0.82 0.04 0.12 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2342963] infer #4680: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2343963] infer #4682: MLP RESTING 0.83 [0.83 0.04 0.12 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2344963] infer #4684: MLP RESTING 0.87 [0.87 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2345963] infer #4686: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2346963] infer #4688: MLP RESTING 0.82 [0.82 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2347963] infer #4690: MLP RESTING 0.86 [0.86 0.04 0.08 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2348963] infer #4692: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2349963] infer #4694: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2350963] infer #4696: MLP RESTING 0.82 [0.82 0.04 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2351963] infer #4698: MLP RESTING 0.89 [0.89 0.04 0.04 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2352963] infer #4700: MLP RESTING 0.88 [0.88 0.05 0.05 0.03] base RESTING | feat 424 us, mlp 53.0 us
+[2353963] infer #4702: MLP RESTING 0.83 [0.83 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2354963] infer #4704: MLP RESTING 0.84 [0.84 0.03 0.10 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2355963] infer #4706: MLP RESTING 0.86 [0.86 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2356963] infer #4708: MLP RESTING 0.86 [0.86 0.04 0.08 0.02] base RESTING | feat 424 us, mlp 53.0 us
+[2357963] infer #4710: MLP RESTING 0.86 [0.86 0.04 0.09 0.02] base RESTING | feat 424 us, mlp 53.0 us
+[2358963] infer #4712: MLP RESTING 0.87 [0.87 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2359963] infer #4714: MLP RESTING 0.86 [0.86 0.04 0.07 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2360963] infer #4716: MLP RESTING 0.84 [0.84 0.04 0.10 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2361963] infer #4718: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2362963] infer #4720: MLP RESTING 0.87 [0.87 0.02 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2363963] infer #4722: MLP RESTING 0.81 [0.81 0.02 0.15 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2364963] infer #4724: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2365963] infer #4726: MLP RESTING 0.83 [0.83 0.04 0.12 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2366963] infer #4728: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2367963] infer #4730: MLP RESTING 0.88 [0.88 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2368963] infer #4732: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2369963] infer #4734: MLP RESTING 0.85 [0.85 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2370963] infer #4736: MLP RESTING 0.87 [0.87 0.03 0.08 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2371963] infer #4738: MLP RESTING 0.85 [0.85 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2372963] infer #4740: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2373963] infer #4742: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2374963] infer #4744: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2375963] infer #4746: MLP RESTING 0.87 [0.87 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2376963] infer #4748: MLP RESTING 0.83 [0.83 0.03 0.13 0.01] base RESTING | feat 424 us, mlp 52.9 us
+[2377963] infer #4750: MLP RESTING 0.80 [0.80 0.03 0.15 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2378963] infer #4752: MLP RESTING 0.81 [0.81 0.03 0.14 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2379963] infer #4754: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2380963] infer #4756: MLP RESTING 0.82 [0.82 0.04 0.13 0.01] base RESTING | feat 424 us, mlp 52.8 us
+[2381963] infer #4758: MLP RESTING 0.88 [0.88 0.04 0.06 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2382963] infer #4760: MLP RESTING 0.88 [0.88 0.04 0.06 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2383963] infer #4762: MLP RESTING 0.86 [0.86 0.03 0.09 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2384963] infer #4764: MLP RESTING 0.84 [0.84 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.8 us
+[2385963] infer #4766: MLP RESTING 0.82 [0.82 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.9 us
+[2386963] infer #4768: MLP RESTING 0.83 [0.83 0.03 0.12 0.02] base RESTING | feat 422 us, mlp 52.8 us
+[2387963] infer #4770: MLP RESTING 0.85 [0.85 0.03 0.10 0.02] base RESTING | feat 422 us, mlp 52.8 us
+[2388963] infer #4772: MLP RESTING 0.85 [0.85 0.03 0.11 0.02] base RESTING | feat 424 us, mlp 52.7 us
+[2389963] infer #4774: MLP RESTING 0.85 [0.85 0.03 0.11 0.01] base RESTING | feat 424 us, mlp 52.7 us
+[2390963] infer #4776: MLP RESTING 0.83 [0.83 0.03 0.13 0.02] base RESTING | feat 424 us, mlp 52.8 us
+### pc> verbose off
+[2391604] > verbose off
+### pc> stats
+[2393109] > stats
+[2393111] features_us              n=256  (of 4781)  min 422.0  median 423.7  p95 423.7  max 423.7  mean 423.7 us
+[2393125] mlp_us                   n=256  (of 4781)  min 52.6  median 52.8  p95 52.9  max 53.0  mean 52.8 us
+[2393135] inference_total_us       n=256  (of 4781)  min 501.1  median 502.9  p95 502.9  max 503.0  mean 502.8 us
+[2393149] sample_to_feedback       n=256  (of 4781)  min 17.5  median 17.5  p95 18.3  max 18.4  mean 17.9 ms
+[2393170] samples 119610, late periods 0, IMU read failures 0 (re-inits 0), light/prox failures 0, AHT failures 0
+[2393189] windows classified 4781, rejected 0, capture samples dropped 0, uptime 2393 s
+### pc> wifi on
+[2394714] > wifi on
+[2394716] Wi-Fi enabled - note: no wifi_config.h, the firmware is offline anyway
+### pc> status
+[2414746] > status
+[2414748] DoseBox lab4-1.0  mode RUN  uptime 2414 s  reset cause: reset button / ST-LINK
+[2414767] model mlp16-1f2ed746
+[2414770] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.86 0.03 0.09 0.02]
+[2414778] IMU ok acc [-0.024 -0.057 1.025] g gyro [0.001 0.000 0.000] rad/s | light 8.1 lux prox 0 | 31.68 C 73.5 %RH
+[2414798] RTC 2026-12-23 08:02:11 (LSE, set)  flash ok  log flash  microSD none
+[2414808] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[2414815] dose: No dose times set

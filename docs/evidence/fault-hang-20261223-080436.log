@@ -1,0 +1,66 @@
+### pc> status
+[2558989] > status
+[2558991] DoseBox lab4-1.0  mode RUN  uptime 2558 s  reset cause: reset button / ST-LINK
+[2558999] model mlp16-1f2ed746
+[2559005] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.85 0.04 0.09 0.02]
+[2559013] IMU ok acc [-0.024 -0.062 1.023] g gyro [-0.002 0.001 -0.001] rad/s | light 7.7 lux prox 1 | 31.79 C 73.3 %RH
+[2559027] RTC 2026-12-23 08:04:35 (LSE, set)  flash ok  log flash  microSD none
+[2559034] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[2559044] dose: No dose times set
+### pc> fault hang
+[2560494] > fault hang
+[2560496] fault injection: hang - the watchdog should reset the board within ~5 s
+boot: uart ok (clock: HSE)
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[      1] model mlp16-1f2ed746: 340 parameters
+[      8] microSD: no card (err 0x4)
+[     12] RTC (LSE): 2026-12-23 08:04:41
+[     27] W25Q flash: JEDEC EF4017, 8 MB; event log at 0x7C0000, next record #1997
+[     55] AHT10/AHT2x (0x38, soft I2C3 PE0/PE1): AHT2x
+[    346] LCD: ST7789 id 040404; RGB matrix (19 x WS2812B): OK
+[    807] ICM20608 at 0x68, WHO_AM_I 0xAF, gyro bias from 50 still readings
+[    956] AP3216C (0x1E): ready (ALS + PS mode)
+[   1007] RW007 firmware version: RW007_2.1.0-a7a0d089-57
+[   1013] RW007 serial number:    rw007c745bb22fc584aa6e568
+[   1019] RW007 MAC address:      FC:58:4A:A6:E5:68
+[   1027] Wi-Fi module: RW007 RW007_2.1.0-a7a0d089-57
+[   1032] no App/Inc/wifi_config.h: running offline (Wi-Fi checked in diagnostics only)
+[   1515] console ready - type 'help'
+[   3463] state - -> RESTING (p=0.85, MLP; baseline says RESTING)
+### pc> status
+[  26263] > status
+[  26265] DoseBox lab4-1.0  mode RUN  uptime 26 s  reset cause: watchdog (IWDG)
+[  26272] model mlp16-1f2ed746
+[  26275] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.88 0.03 0.07 0.02]
+[  26292] IMU ok acc [-0.024 -0.061 1.025] g gyro [0.001 0.000 0.000] rad/s | light 8.4 lux prox 0 | 31.83 C 73.5 %RH
+[  26306] RTC 2026-12-23 08:05:07 (LSE, set)  flash ok  log flash  microSD none
+[  26313] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[  26323] dose: No dose times set
+### pc> fault none
+[  27770] > fault none
+[  27772] fault injection: none
+### pc> stats
+[  32852] > stats
+[  32854] features_us              n=60   (of 60)  min 423.7  median 423.7  p95 423.7  max 3854.6  mean 480.9 us
+[  32868] mlp_us                   n=60   (of 60)  min 52.7  median 52.9  p95 52.9  max 53.0  mean 52.9 us
+[  32877] inference_total_us       n=60   (of 60)  min 502.7  median 502.9  p95 502.9  max 3933.8  mean 560.0 us
+[  32897] sample_to_feedback       n=60   (of 60)  min 17.3  median 17.5  p95 17.5  max 17.5  mean 17.5 ms
+[  32910] samples 1597, late periods 0, IMU read failures 0 (re-inits 0), light/prox failures 0, AHT failures 0
+[  32923] windows classified 60, rejected 0, capture samples dropped 0, uptime 32 s
+### pc> log 10
+[  34368] > log 10
+[  34370] #1999 FAULT           day 20810 08:05:08 up=27s cls=254 conf=0 val=0 T=31.83C RH=73%
+[  34379] #1998 STATE           day 20810 08:04:44 up=3s cls=0 conf=849 val=0 T=0.00C RH=0%
+[  34407] #1997 BOOT            day 20810 08:04:42 up=1s cls=-1 conf=0 val=0 T=0.00C RH=0%
+[  34415] #1996 FAULT           day 20810 08:04:37 up=2560s cls=254 conf=0 val=8 T=31.78C RH=73%
+[  34428] #1995 FAULT           day 20810 08:04:27 up=2550s cls=254 conf=0 val=0 T=31.78C RH=73%
+[  34436] #1993 FAULT           day 20810 08:03:55 up=2519s cls=254 conf=0 val=0 T=31.76C RH=73%
+[  34448] #1992 FAULT           day 20810 08:03:34 up=2497s cls=254 conf=0 val=2 T=31.73C RH=73%
+[  34457] #1991 FAULT           day 20810 08:02:36 up=2439s cls=254 conf=0 val=0 T=31.70C RH=73%
+[  34470] #1990 FAULT           day 20810 08:02:15 up=2418s cls=-1 conf=0 val=19 T=31.67C RH=73%
+[  34490] #1989 FAULT           day 20810 08:02:14 up=2418s cls=254 conf=0 val=1 T=31.67C RH=73%
+[  34499] (10 records from flash, newest first; region 0x7C0000, 256 KB)

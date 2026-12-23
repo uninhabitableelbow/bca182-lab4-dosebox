@@ -1,0 +1,200 @@
+### pc> stats
+] state RESTING -> KNOCKED (p=1.00, MLP; baseline says CARRIED)
+[1083463] state KNOCKED -> RESTING (p=0.48, MLP; baseline says CARRIED)
+[1094963] state RESTIN[1147197] > stats
+[1147199] features_us              n=256  (of 2289)  min 411.9  median 423.7  p95 424.3  max 425.3  mean 423.3 us
+[1147213] mlp_us                   n=256  (of 2289)  min 52.6  median 52.9  p95 53.0  max 53.1  mean 52.9 us
+[1147227] inference_total_us       n=256  (of 2289)  min 490.8  median 502.9  p95 503.4  max 508.6  mean 502.5 us
+[1147237] sample_to_feedback       n=256  (of 2289)  min 17.5  median 17.5  p95 17.5  max 53.4  mean 17.9 ms
+[1147251] samples 57314, late periods 0, IMU read failures 0 (re-inits 0), light/prox failures 0, AHT failures 0
+[1147264] windows classified 2289, rejected 0, capture samples dropped 0, uptime 1147 s
+### pc> status
+[2048719] > status
+[2048725] DoseBox lab4-1.0  mode RUN  uptime 2048 s  reset cause: reset button / ST-LINK
+[2048732] model mlp16-1f2ed746
+[2048735] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.78 0.03 0.16 0.02]
+[2048747] IMU ok acc [-0.022 -0.058 1.026] g gyro [0.002 0.000 -0.001] rad/s | light 8.4 lux prox 0 | 31.58 C 74.0 %RH
+[2048769] RTC 2026-12-23 07:56:05 (LSE, set)  flash ok  log flash  microSD none
+[2048776] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[2048792] dose: No dose times set
+### pc> tasks
+[2050228] > tasks
+[2050231] task         prio state    stack_free    cpu%
+[2050236] console        22 run          1764 B   0.02
+[2050244] logger         20 ready        2224 B   0.08
+[2050249] IDLE            0 ready         432 B  71.92
+[2050254] sensor         45 blocked      1672 B  23.25
+[2050259] net            18 blocked      5328 B   0.00
+[2050267] tcpip          40 blocked      1860 B   0.01
+[2050272] infer          41 blocked      1584 B   0.15
+[2050277] env            26 blocked      1488 B   0.05
+[2050292] ui             33 blocked      2368 B   4.53
+[2050297] wifi_handle    32 blocked      1836 B   0.00
+[2050305] Tmr Svc         2 blocked       884 B   0.00
+[2050310] wifi_xfer      40 susp         1796 B   0.00
+[2050315] (cpu% since the previous 'tasks' call; first call: since boot)
+### pc> mem
+[2051743] > mem
+[2051744] flash used 191256 B of 1048576 (18.2 %)
+[2051749] SRAM .data 600 B + .bss 81632 B = 82232 B of 131072 (rest: MSP stack + newlib heap)
+[2051768] CCM  FreeRTOS heap 57344 B: free now 16816 B, minimum ever 16816 B
+[2051775] model: 340 parameters, 1488 B in flash (weights, biases, standardisation); self-test windows 25600 B
+### pc> stats
+[2053243] > stats
+[2053245] features_us              n=256  (of 4101)  min 420.3  median 423.7  p95 423.7  max 423.7  mean 423.6 us
+[2053256] mlp_us                   n=256  (of 4101)  min 52.6  median 52.9  p95 52.9  max 53.0  mean 52.8 us
+[2053269] inference_total_us       n=256  (of 4101)  min 499.5  median 502.9  p95 502.9  max 503.0  mean 502.8 us
+[2053289] sample_to_feedback       n=256  (of 4101)  min 17.5  median 17.5  p95 17.5  max 17.5  mean 17.5 ms
+[2053299] samples 102616, late periods 0, IMU read failures 0 (re-inits 0), light/prox failures 0, AHT failures 0
+[2053312] windows classified 4101, rejected 0, capture samples dropped 0, uptime 2053 s
+### pc> selftest
+[2054766] > selftest
+[2054768]   window 0: ok  feature err 4.01e-05  prob err 7.45e-09  MLP RESTING (python RESTING)
+[2054777]   window 1: ok  feature err 4.21e-05  prob err 1.49e-08  MLP RESTING (python RESTING)
+[2054796]   window 2: ok  feature err 2.60e-05  prob err 2.61e-08  MLP LID_OPEN (python LID_OPEN)
+[2054808]   window 3: ok  feature err 2.00e-05  prob err 2.36e-11  MLP KNOCKED (python KNOCKED)
+[2054817]   window 4: ok  feature err 2.52e-06  prob err 1.19e-07  MLP CARRIED (python CARRIED)
+[2054830]   window 5: ok  feature err 4.24e-06  prob err 3.73e-08  MLP CARRIED (python CARRIED)
+[2054839]   window 6: ok  feature err 1.03e-07  prob err 5.82e-11  MLP KNOCKED (python KNOCKED)
+[2054851]   window 7: ok  feature err 1.77e-07  prob err 1.06e-10  MLP KNOCKED (python KNOCKED)
+[2054859] selftest: 0 of 8 windows failed -> PASS
+### pc> bench 100 csv
+[2056270] > bench 100 csv
+[2056273] benchmark: 100 inferences on 8 stored test windows (scheduler suspended during each run)
+[2056291] B,0,443.02,52.89,495.92,RESTING
+[2056296] B,1,445.64,52.80,498.43,RESTING
+[2056303] B,2,443.33,52.93,496.26,LID_OPEN
+[2056308] B,3,445.80,52.79,498.60,KNOCKED
+[2056312] B,4,437.45,52.89,490.35,CARRIED
+[2056317] B,5,444.52,52.92,497.43,CARRIED
+[2056324] B,6,439.38,52.83,492.21,KNOCKED
+[2056329] B,7,445.85,52.95,498.80,KNOCKED
+[2056333] B,8,443.02,52.89,495.92,RESTING
+[2056337] B,9,443.02,52.80,495.82,RESTING
+[2056345] B,10,443.33,52.93,496.26,LID_OPEN
+[2056350] B,11,445.88,52.79,498.67,KNOCKED
+[2056354] B,12,437.45,52.89,490.35,CARRIED
+[2056370] B,13,444.51,52.92,497.42,CARRIED
+[2056374] B,14,439.38,52.83,492.21,KNOCKED
+[2056379] B,15,445.89,52.95,498.85,KNOCKED
+[2056392] B,16,443.02,52.89,495.92,RESTING
+[2056397] B,17,445.54,52.80,498.33,RESTING
+[2056405] B,18,445.93,52.93,498.86,LID_OPEN
+[2056409] B,19,443.30,52.79,496.10,KNOCKED
+[2056414] B,20,440.03,52.89,492.92,CARRIED
+[2056418] B,21,441.94,52.92,494.86,CARRIED
+[2056426] B,22,441.73,52.83,494.57,KNOCKED
+[2056430] B,23,443.30,52.95,496.26,KNOCKED
+[2056435] B,24,445.73,52.89,498.62,RESTING
+[2056439] B,25,443.02,52.80,495.82,RESTING
+[2056447] B,26,443.33,52.93,496.26,LID_OPEN
+[2056452] B,27,445.85,52.79,498.64,KNOCKED
+[2056456] B,28,437.45,52.89,490.35,CARRIED
+[2056464] B,29,441.94,52.92,494.86,CARRIED
+[2056469] B,30,442.19,52.83,495.02,KNOCKED
+[2056473] B,31,443.30,52.95,496.26,KNOCKED
+[2056490] B,32,443.02,52.89,495.92,RESTING
+[2056494] B,33,443.02,52.80,495.82,RESTING
+[2056499] B,34,445.80,52.93,498.73,LID_OPEN
+[2056507] B,35,445.77,52.79,498.57,KNOCKED
+[2056511] B,36,437.45,52.89,490.35,CARRIED
+[2056516] B,37,444.67,52.92,497.59,CARRIED
+[2056524] B,38,439.38,55.26,494.63,KNOCKED
+[2056528] B,39,443.30,52.95,496.26,KNOCKED
+[2056532] B,40,443.02,52.89,495.92,RESTING
+[2056537] B,41,445.53,52.80,498.33,RESTING
+[2056545] B,42,446.07,52.93,498.99,LID_OPEN
+[2056549] B,43,443.30,52.79,496.10,KNOCKED
+[2056554] B,44,440.15,52.89,493.05,CARRIED
+[2056569] B,45,441.94,52.92,494.86,CARRIED
+[2056574] B,46,442.08,52.83,494.91,KNOCKED
+[2056578] B,47,443.30,52.95,496.26,KNOCKED
+[2056592] B,48,444.20,52.89,497.09,RESTING
+[2056596] B,49,443.02,52.80,495.82,RESTING
+[2056604] B,50,443.33,52.93,496.26,LID_OPEN
+[2056609] B,51,445.73,52.79,498.52,KNOCKED
+[2056613] B,52,437.45,52.89,490.35,CARRIED
+[2056618] B,53,444.52,52.92,497.43,CARRIED
+[2056625] B,54,439.38,52.83,492.21,KNOCKED
+[2056630] B,55,445.79,52.95,498.74,KNOCKED
+[2056634] B,56,443.02,52.89,495.92,RESTING
+[2056639] B,57,445.51,52.80,498.31,RESTING
+[2056647] B,58,445.91,52.93,498.84,LID_OPEN
+[2056651] B,59,443.30,52.79,496.10,KNOCKED
+[2056656] B,60,440.00,52.89,492.89,CARRIED
+[2056663] B,61,441.94,52.92,494.86,CARRIED
+[2056668] B,62,441.83,52.83,494.67,KNOCKED
+[2056672] B,63,443.30,52.95,496.26,KNOCKED
+[2056677] B,64,443.02,52.89,495.92,RESTING
+[2056691] B,65,445.79,52.80,498.58,RESTING
+[2056695] B,66,443.33,52.93,496.26,LID_OPEN
+[2056703] B,67,445.77,52.79,498.57,KNOCKED
+[2056708] B,68,440.04,52.89,492.93,CARRIED
+[2056712] B,69,441.94,52.92,494.86,CARRIED
+[2056717] B,70,441.92,52.83,494.76,KNOCKED
+[2056724] B,71,443.30,52.95,496.26,KNOCKED
+[2056729] B,72,445.48,52.89,498.37,RESTING
+[2056733] B,73,443.02,52.80,495.82,RESTING
+[2056738] B,74,446.33,52.93,499.26,LID_OPEN
+[2056746] B,75,445.89,52.79,498.68,KNOCKED
+[2056750] B,76,437.45,52.89,490.35,CARRIED
+[2056766] B,77,441.94,55.34,497.28,CARRIED
+[2056770] B,78,439.38,52.83,492.21,KNOCKED
+[2056775] B,79,445.88,52.95,498.83,KNOCKED
+[2056779] B,80,443.02,52.89,495.92,RESTING
+[2056793] B,81,445.51,52.80,498.30,RESTING
+[2056797] B,82,443.33,52.93,496.26,LID_OPEN
+[2056805] B,83,443.30,52.79,496.10,KNOCKED
+[2056810] B,84,440.18,52.89,493.08,CARRIED
+[2056814] B,85,441.94,52.92,494.86,CARRIED
+[2056819] B,86,441.93,52.83,494.77,KNOCKED
+[2056826] B,87,443.30,52.95,496.26,KNOCKED
+[2056831] B,88,445.54,52.89,498.43,RESTING
+[2056835] B,89,443.02,52.80,495.82,RESTING
+[2056843] B,90,446.02,52.93,498.95,LID_OPEN
+[2056848] B,91,446.08,52.79,498.88,KNOCKED
+[2056852] B,92,437.45,52.89,490.35,CARRIED
+[2056857] B,93,444.49,52.92,497.41,CARRIED
+[2056864] B,94,439.38,52.83,492.21,KNOCKED
+[2056869] B,95,445.80,52.95,498.76,KNOCKED
+[2056874] B,96,443.02,52.89,495.92,RESTING
+[2056878] B,97,443.02,52.80,495.82,RESTING
+[2056892] B,98,443.33,52.93,496.26,LID_OPEN
+[2056897] B,99,445.77,52.79,498.57,KNOCKED
+[2056904] features                 n=100  (of 100)  min 437.5  median 443.3  p95 445.9  max 446.3  mean 443.1 us
+[2056915] mlp                      n=100  (of 100)  min 52.8  median 52.9  p95 53.0  max 55.3  mean 52.9 us
+[2056928] features+mlp             n=100  (of 100)  min 490.3  median 496.2  p95 498.8  max 499.3  mean 496.0 us
+[2056938] CPU 168 MHz, compiled with GCC 7.2.1 20170904 (release) [ARM/embedded-7-branch revision 255204], -O2, FPU fpv4-sp-d16 hard-float
+### pc> log 30
+[2062336] > log 30
+[2062338] #1988 STATE           day 20810 07:40:16 up=1099s cls=0 conf=880 val=0 T=30.99C RH=75%
+[2062350] #1987 LID_UNSCHEDULED day 20810 07:40:14 up=1097s cls=1 conf=622 val=460 T=30.99C RH=75%
+[2062370] #1986 STATE           day 20810 07:40:14 up=1097s cls=1 conf=622 val=0 T=30.99C RH=75%
+[2062378] #1985 KNOCK           day 20810 07:40:11 up=1094s cls=3 conf=992 val=0 T=30.98C RH=75%
+[2062396] #1984 STATE           day 20810 07:40:11 up=1094s cls=3 conf=992 val=0 T=30.98C RH=75%
+[2062408] #1983 STATE           day 20810 07:40:00 up=1083s cls=0 conf=482 val=0 T=31.02C RH=75%
+[2062417] #1982 KNOCK           day 20810 07:39:55 up=1078s cls=3 conf=998 val=0 T=31.05C RH=75%
+[2062429] #1981 STATE           day 20810 07:39:55 up=1078s cls=3 conf=998 val=0 T=31.05C RH=75%
+[2062438] #1980 STATE           day 20810 07:39:43 up=1066s cls=0 conf=878 val=0 T=31.06C RH=75%
+[2062450] #1979 LID_UNSCHEDULED day 20810 07:39:42 up=1065s cls=1 conf=928 val=459 T=31.06C RH=75%
+[2062459] #1978 STATE           day 20810 07:39:42 up=1065s cls=1 conf=928 val=0 T=31.06C RH=75%
+[2062471] #1977 KNOCK           day 20810 07:39:23 up=1046s cls=3 conf=999 val=0 T=31.10C RH=75%
+[2062492] #1976 STATE           day 20810 07:39:23 up=1046s cls=3 conf=999 val=0 T=31.10C RH=75%
+[2062504] #1975 STATE           day 20810 07:38:45 up=1008s cls=0 conf=823 val=0 T=31.02C RH=75%
+[2062512] #1974 LID_UNSCHEDULED day 20810 07:38:44 up=1007s cls=1 conf=690 val=458 T=31.02C RH=75%
+[2062525] #1973 STATE           day 20810 07:38:44 up=1007s cls=1 conf=690 val=0 T=31.02C RH=75%
+[2062533] #1972 KNOCK           day 20810 07:38:26 up=989s cls=3 conf=982 val=0 T=31.12C RH=75%
+[2062545] #1971 STATE           day 20810 07:38:26 up=989s cls=3 conf=982 val=0 T=31.12C RH=75%
+[2062554] #1970 STATE           day 20810 07:38:12 up=975s cls=0 conf=741 val=0 T=31.16C RH=75%
+[2062574] #1969 KNOCK           day 20810 07:38:05 up=968s cls=3 conf=999 val=0 T=31.08C RH=75%
+[2062592] #1968 STATE           day 20810 07:38:05 up=968s cls=3 conf=999 val=0 T=31.08C RH=75%
+[2062604] #1967 STATE           day 20810 07:38:05 up=968s cls=0 conf=442 val=0 T=31.08C RH=75%
+[2062612] #1966 KNOCK           day 20810 07:37:45 up=948s cls=3 conf=999 val=0 T=31.12C RH=76%
+[2062624] #1965 STATE           day 20810 07:37:45 up=948s cls=3 conf=999 val=0 T=31.12C RH=76%
+[2062633] #1964 STATE           day 20810 07:37:44 up=947s cls=2 conf=894 val=0 T=31.12C RH=76%
+[2062645] #1963 KNOCK           day 20810 07:37:43 up=946s cls=3 conf=987 val=0 T=31.12C RH=76%
+[2062653] #1962 STATE           day 20810 07:37:43 up=946s cls=3 conf=987 val=0 T=31.12C RH=76%
+[2062665] #1961 STATE           day 20810 07:37:43 up=946s cls=0 conf=512 val=0 T=31.12C RH=76%
+[2062674] #1960 KNOCK           day 20810 07:37:20 up=923s cls=3 conf=999 val=0 T=30.95C RH=75%
+[2062692] #1959 STATE           day 20810 07:37:20 up=923s cls=3 conf=999 val=0 T=30.95C RH=75%
+[2062704] (30 records from flash, newest first; region 0x7C0000, 256 KB)

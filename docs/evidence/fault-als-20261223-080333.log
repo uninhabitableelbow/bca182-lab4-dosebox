@@ -1,0 +1,47 @@
+### pc> status
+[2495971] > status
+[2495973] DoseBox lab4-1.0  mode RUN  uptime 2495 s  reset cause: reset button / ST-LINK
+[2495992] model mlp16-1f2ed746
+[2495995] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.86 0.04 0.09 0.02]
+[2496007] IMU ok acc [-0.023 -0.053 1.023] g gyro [0.000 0.000 0.000] rad/s | light 8.4 lux prox 0 | 31.74 C 73.4 %RH
+[2496017] RTC 2026-12-23 08:03:32 (LSE, set)  flash ok  log flash  microSD none
+[2496028] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[2496034] dose: No dose times set
+### pc> fault als
+[2497489] > fault als
+[2497491] fault injection: als
+[2498483] AP3216C read failures: light/proximity marked invalid
+### pc> status
+[2517543] > status
+[2517545] DoseBox lab4-1.0  mode RUN  uptime 2517 s  reset cause: reset button / ST-LINK
+[2517553] model mlp16-1f2ed746
+[2517567] state RESTING (raw RESTING, baseline RESTING, source baseline)  p=[0.74 0.04 0.21 0.01]
+[2517575] IMU ok acc [-0.025 -0.057 1.023] g gyro [0.000 0.000 0.001] rad/s | light 8.4 lux prox 0 | 31.77 C 73.4 %RH
+[2517589] RTC 2026-12-23 08:03:54 (LSE, set)  flash ok  log flash  microSD none
+[2517596] network: state 0, published 0, dropped 0, faults 0x2, muted 0
+[2517606] dose: No dose times set
+### pc> fault none
+[2519051] > fault none
+[2519053] fault injection: none
+[2519089] AP3216C readings restored
+### pc> stats
+[2524112] > stats
+[2524113] features_us              n=256  (of 4996)  min 421.8  median 423.7  p95 423.7  max 426.6  mean 423.6 us
+[2524128] mlp_us                   n=256  (of 4996)  min 52.6  median 52.9  p95 52.9  max 53.0  mean 52.8 us
+[2524138] inference_total_us       n=256  (of 4996)  min 501.0  median 502.9  p95 502.9  max 3832.4  mean 515.8 us
+[2524152] sample_to_feedback       n=256  (of 5043)  min 17.5  median 17.5  p95 17.5  max 17.5  mean 17.5 ms
+[2524173] samples 126160, late periods 0, IMU read failures 1077 (re-inits 0), light/prox failures 206, AHT failures 0
+[2524193] windows classified 4996, rejected 47, capture samples dropped 0, uptime 2524 s
+### pc> log 10
+[2525629] > log 10
+[2525630] #1993 FAULT           day 20810 08:03:55 up=2519s cls=254 conf=0 val=0 T=31.76C RH=73%
+[2525639] #1992 FAULT           day 20810 08:03:34 up=2497s cls=254 conf=0 val=2 T=31.73C RH=73%
+[2525651] #1991 FAULT           day 20810 08:02:36 up=2439s cls=254 conf=0 val=0 T=31.70C RH=73%
+[2525663] #1990 FAULT           day 20810 08:02:15 up=2418s cls=-1 conf=0 val=19 T=31.67C RH=73%
+[2525672] #1989 FAULT           day 20810 08:02:14 up=2418s cls=254 conf=0 val=1 T=31.67C RH=73%
+[2525690] #1988 STATE           day 20810 07:40:16 up=1099s cls=0 conf=880 val=0 T=30.99C RH=75%
+[2525699] #1987 LID_UNSCHEDULED day 20810 07:40:14 up=1097s cls=1 conf=622 val=460 T=30.99C RH=75%
+[2525711] #1986 STATE           day 20810 07:40:14 up=1097s cls=1 conf=622 val=0 T=30.99C RH=75%
+[2525719] #1985 KNOCK           day 20810 07:40:11 up=1094s cls=3 conf=992 val=0 T=30.98C RH=75%
+[2525732] #1984 STATE           day 20810 07:40:11 up=1094s cls=3 conf=992 val=0 T=30.98C RH=75%
+[2525744] (10 records from flash, newest first; region 0x7C0000, 256 KB)

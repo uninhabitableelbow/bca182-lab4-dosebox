@@ -1,0 +1,45 @@
+### pc> status
+[2527255] > status
+[2527257] DoseBox lab4-1.0  mode RUN  uptime 2527 s  reset cause: reset button / ST-LINK
+[2527268] model mlp16-1f2ed746
+[2527271] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.87 0.03 0.08 0.02]
+[2527279] IMU ok acc [-0.022 -0.061 1.027] g gyro [-0.003 0.000 0.000] rad/s | light 8.8 lux prox 0 | 31.77 C 73.4 %RH
+[2527303] RTC 2026-12-23 08:04:04 (LSE, set)  flash ok  log flash  microSD none
+[2527310] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[2527316] dose: No dose times set
+### pc> fault flash
+[2528770] > fault flash
+[2528772] fault injection: flash
+### pc> status
+[2548831] > status
+[2548833] DoseBox lab4-1.0  mode RUN  uptime 2548 s  reset cause: reset button / ST-LINK
+[2548844] model mlp16-1f2ed746
+[2548847] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.85 0.03 0.10 0.02]
+[2548855] IMU ok acc [-0.020 -0.049 1.025] g gyro [0.002 -0.001 0.000] rad/s | light 8.4 lux prox 8 | 31.76 C 73.3 %RH
+[2548869] RTC 2026-12-23 08:04:25 (LSE, set)  flash ok  log RAM  microSD none
+[2548876] network: state 0, published 0, dropped 0, faults 0x4, muted 0
+[2548892] dose: No dose times set
+### pc> fault none
+[2550366] > fault none
+[2550368] fault injection: none
+### pc> stats
+[2555410] > stats
+[2555412] features_us              n=256  (of 5058)  min 421.8  median 423.7  p95 423.7  max 426.6  mean 423.6 us
+[2555427] mlp_us                   n=256  (of 5058)  min 52.6  median 52.9  p95 52.9  max 53.0  mean 52.8 us
+[2555437] inference_total_us       n=256  (of 5058)  min 501.0  median 502.9  p95 502.9  max 3832.4  mean 515.8 us
+[2555451] sample_to_feedback       n=256  (of 5105)  min 17.5  median 17.5  p95 17.5  max 17.5  mean 17.5 ms
+[2555464] samples 127725, late periods 0, IMU read failures 1077 (re-inits 0), light/prox failures 206, AHT failures 0
+[2555477] windows classified 5059, rejected 47, capture samples dropped 0, uptime 2555 s
+### pc> log 10
+[2557015] > log 10
+[2557016] #1995 FAULT           day 20810 08:04:27 up=2550s cls=254 conf=0 val=0 T=31.78C RH=73%
+[2557029] #1993 FAULT           day 20810 08:03:55 up=2519s cls=254 conf=0 val=0 T=31.76C RH=73%
+[2557037] #1992 FAULT           day 20810 08:03:34 up=2497s cls=254 conf=0 val=2 T=31.73C RH=73%
+[2557049] #1991 FAULT           day 20810 08:02:36 up=2439s cls=254 conf=0 val=0 T=31.70C RH=73%
+[2557058] #1990 FAULT           day 20810 08:02:15 up=2418s cls=-1 conf=0 val=19 T=31.67C RH=73%
+[2557070] #1989 FAULT           day 20810 08:02:14 up=2418s cls=254 conf=0 val=1 T=31.67C RH=73%
+[2557079] #1988 STATE           day 20810 07:40:16 up=1099s cls=0 conf=880 val=0 T=30.99C RH=75%
+[2557097] #1987 LID_UNSCHEDULED day 20810 07:40:14 up=1097s cls=1 conf=622 val=460 T=30.99C RH=75%
+[2557109] #1986 STATE           day 20810 07:40:14 up=1097s cls=1 conf=622 val=0 T=30.99C RH=75%
+[2557118] #1985 KNOCK           day 20810 07:40:11 up=1094s cls=3 conf=992 val=0 T=30.98C RH=75%
+[2557130] (10 records from flash, newest first; region 0x7C0000, 256 KB)

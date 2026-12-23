@@ -1,0 +1,48 @@
+boot: uart ok
+boot: bsp ok
+boot: rtc ok
+boot: app_init
+boot: queues ok
+boot: tasks created
+[    348] LCD: ST7789 id 040404; RGB matrix (19 x WS2812B): OK
+[  10145] > lcd
+[  10146] FSMC BCR3 00005081 BTR3 0FF03C0F BWTR3 0FF00809
+[  10153] GPIOD MODER A8000A6A AFR 00CC0CCC CCC00000
+[  10158] GPIOE MODER 002A8005 AFR C0000000 00000CCC
+[  10166] GPIOG MODER 40200000 AFR 00000000 00000C00
+[  10170] PD3(RST) out=1  PF9(BL) out=1
+[  10174] RDDID(04)->04  RDDST(09)->19  RDDPM(0A)->1A  RDDCOLMOD(0C)->0C  ID1(DA)->FA ID2(DB)->FF ID3(DC)->FC
+[  10189] fill red
+[  11708] fill green
+[  11963] state CARRIED -> RESTING (p=0.93, MLP; baseline says CARRIED)
+[  13226] fill blue
+[  14744] fill white
+[  16259] fill black
+
+[  21208] > lcd init
+[  21210] FSMC BCR3 00005081 BTR3 0FF03C0F BWTR3 0FF00809
+[  21215] GPIOD MODER A8000A6A AFR 00CC0CCC CCC00000
+[  21219] GPIOE MODER 002A8005 AFR C0000000 00000CCC
+[  21227] GPIOG MODER 40200000 AFR 00000000 00000C00
+[  21232] PD3(RST) out=1  PF9(BL) out=1
+[  21572] re-init: id 040404
+[  21575] RDDID(04)->04  RDDST(09)->19  RDDPM(0A)->1A  RDDCOLMOD(0C)->0C  ID1(DA)->FA ID2(DB)->FF ID3(DC)->FC
+[  21590] fill red
+[  23109] fill green
+[  24627] fill blue
+[  25963] state RESTING -> CARRIED (p=1.00, MLP; baseline says CARRIED)
+[  26145] fill white
+[  26963] state CARRIED -> RESTING (p=0.99, MLP; baseline says CARRIED)
+[  27663] fill black
+[  28963] state RESTING -> CARRIED (p=1.00, MLP; baseline says CARRIED)
+[  30463] state CARRIED -> RESTING (p=0.94, MLP; baseline says CARRIED)
+
+
+[exited with code 0]
+
+# 'lcd bitbang' run (same pins as GPIOs, no FSMC), copied from the serial console session of 2026-12-22:
+[   8293] > lcd bitbang
+[   8516] bitbang RDDID: 00 00 00 00 (expect dummy, 85 or 81, B3 ...)
+[   8929] bitbang: init sent and screen filled RED - is the LCD red now?
+[  14272] restored FSMC: id 040404
+# Observed: the screen stayed white. Minimal LCD-only program (tools/lcdtest): red LED blinked, screen white.

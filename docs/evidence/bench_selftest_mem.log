@@ -1,0 +1,51 @@
+[  21891] > status
+[  21893] DoseBox lab4-1.0  mode RUN  uptime 21 s  reset cause: reset button / ST-LINK
+[  21904] model mlp16-1f2ed746
+[  21906] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.83 0.03 0.12 0.02]
+[  21915] IMU ok acc [-0.025 -0.062 1.024] g gyro [0.000 0.000 -0.001] rad/s | light 8.1 lux prox 6 | 30.82 C 75.5 %RH
+[  21929] RTC 2026-12-23 07:22:18 (LSE, set)  flash ok  log flash  microSD none
+[  21936] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[  21945] dose: No dose times set
+[  24070] > selftest
+[  24072]   window 0: ok  feature err 4.01e-05  prob err 7.45e-09  MLP RESTING (python RESTING)
+[  24091]   window 1: ok  feature err 4.21e-05  prob err 1.49e-08  MLP RESTING (python RESTING)
+[  24103]   window 2: ok  feature err 2.60e-05  prob err 2.61e-08  MLP LID_OPEN (python LID_OPEN)
+[  24112]   window 3: ok  feature err 2.00e-05  prob err 2.36e-11  MLP KNOCKED (python KNOCKED)
+[  24125]   window 4: ok  feature err 2.52e-06  prob err 1.19e-07  MLP CARRIED (python CARRIED)
+[  24134]   window 5: ok  feature err 4.24e-06  prob err 3.73e-08  MLP CARRIED (python CARRIED)
+[  24146]   window 6: ok  feature err 1.03e-07  prob err 5.82e-11  MLP KNOCKED (python KNOCKED)
+[  24155]   window 7: ok  feature err 1.77e-07  prob err 1.06e-10  MLP KNOCKED (python KNOCKED)
+[  24167] selftest: 0 of 8 windows failed -> PASS
+[  27189] > bench 100
+[  27191] benchmark: 100 inferences on 8 stored test windows (scheduler suspended during each run)
+[  27273] features                 n=100  (of 100)  min 437.5  median 443.3  p95 445.8  max 446.3  mean 442.7 us
+[  27292] mlp                      n=100  (of 100)  min 52.8  median 52.9  p95 55.8  max 55.9  mean 53.3 us
+[  27306] features+mlp             n=100  (of 100)  min 490.3  median 496.3  p95 498.8  max 499.2  mean 495.9 us
+[  27316] CPU 168 MHz, compiled with GCC 7.2.1 20170904 (release) [ARM/embedded-7-branch revision 255204], -O2, FPU fpv4-sp-d16 hard-float
+[  35265] > mem
+[  35267] flash used 191256 B of 1048576 (18.2 %)
+[  35271] SRAM .data 600 B + .bss 81632 B = 82232 B of 131072 (rest: MSP stack + newlib heap)
+[  35289] CCM  FreeRTOS heap 57344 B: free now 16816 B, minimum ever 16816 B
+[  35296] model: 340 parameters, 1488 B in flash (weights, biases, standardisation); self-test windows 25600 B
+[  37443] > tasks
+[  37446] task         prio state    stack_free    cpu%
+[  37451] console        22 run          1764 B   0.93
+[  37455] IDLE            0 ready         432 B  71.02
+[  37464] ui             33 blocked      2456 B   4.41
+[  37469] sensor         45 blocked      1672 B  23.18
+[  37474] tcpip          40 blocked      1860 B   0.01
+[  37491] net            18 blocked      5328 B   0.08
+[  37496] infer          41 blocked      1584 B   0.13
+[  37504] env            26 blocked      1688 B   0.09
+[  37509] logger         20 blocked      2224 B   0.13
+[  37514] wifi_xfer      40 susp         1796 B   0.01
+[  37519] wifi_handle    32 blocked      1836 B   0.00
+[  37527] Tmr Svc         2 blocked       884 B   0.00
+[  37532] (cpu% since the previous 'tasks' call; first call: since boot)
+[  40543] > stats
+[  40545] features_us              n=76   (of 76)  min 423.7  median 423.7  p95 423.7  max 3854.1  mean 468.8 us
+[  40555] mlp_us                   n=76   (of 76)  min 52.6  median 52.8  p95 52.9  max 52.9  mean 52.8 us
+[  40568] inference_total_us       n=76   (of 76)  min 502.6  median 502.9  p95 502.9  max 3933.3  mean 548.0 us
+[  40579] sample_to_feedback       n=76   (of 76)  min 17.3  median 17.5  p95 17.5  max 17.5  mean 17.5 ms
+[  40609] samples 1982, late periods 0, IMU read failures 0 (re-inits 0), light/prox failures 0, AHT failures 0
+[  40619] windows classified 76, rejected 0, capture samples dropped 0, uptime 40 s

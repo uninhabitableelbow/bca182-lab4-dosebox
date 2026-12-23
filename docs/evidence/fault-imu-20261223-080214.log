@@ -1,0 +1,47 @@
+### pc> status
+[2416569] > status
+[2416571] DoseBox lab4-1.0  mode RUN  uptime 2416 s  reset cause: reset button / ST-LINK
+[2416579] model mlp16-1f2ed746
+[2416591] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.86 0.04 0.09 0.02]
+[2416599] IMU ok acc [-0.018 -0.059 1.022] g gyro [0.000 -0.001 0.000] rad/s | light 8.4 lux prox 0 | 31.67 C 73.5 %RH
+[2416613] RTC 2026-12-23 08:02:13 (LSE, set)  flash ok  log flash  microSD none
+[2416624] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[2416630] dose: No dose times set
+### pc> fault imu
+[2418079] > fault imu
+[2418090] fault injection: imu
+[2418460] infer: window rejected (19 invalid samples) - no prediction while the sensor is faulty
+### pc> status
+[2438112] > status
+[2438113] DoseBox lab4-1.0  mode RUN  uptime 2438 s  reset cause: reset button / ST-LINK
+[2438121] model mlp16-1f2ed746
+[2438124] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.86 0.03 0.09 0.02]
+[2438132] IMU FAIL acc [-0.026 -0.056 1.021] g gyro [0.001 0.000 -0.001] rad/s | light 8.4 lux prox 0 | 31.70 C 73.6 %RH
+[2438143] RTC 2026-12-23 08:02:34 (LSE, set)  flash ok  log flash  microSD none
+[2438150] network: state 0, published 0, dropped 0, faults 0x1, muted 0
+[2438164] dose: No dose times set
+### pc> fault none
+[2439628] > fault none
+[2439630] fault injection: none
+[2441963] infer: valid windows again
+### pc> stats
+[2444677] > stats
+[2444679] features_us              n=256  (of 4837)  min 422.0  median 423.7  p95 423.7  max 426.6  mean 423.6 us
+[2444699] mlp_us                   n=256  (of 4837)  min 52.6  median 52.9  p95 52.9  max 53.0  mean 52.8 us
+[2444713] inference_total_us       n=256  (of 4837)  min 501.1  median 502.9  p95 502.9  max 3832.4  mean 515.8 us
+[2444727] sample_to_feedback       n=256  (of 4884)  min 17.5  median 17.5  p95 18.3  max 18.4  mean 17.7 ms
+[2444737] samples 122188, late periods 0, IMU read failures 1077 (re-inits 0), light/prox failures 0, AHT failures 0
+[2444751] windows classified 4837, rejected 47, capture samples dropped 0, uptime 2444 s
+### pc> log 10
+[2446189] > log 10
+[2446191] #1991 FAULT           day 20810 08:02:36 up=2439s cls=254 conf=0 val=0 T=31.70C RH=73%
+[2446203] #1990 FAULT           day 20810 08:02:15 up=2418s cls=-1 conf=0 val=19 T=31.67C RH=73%
+[2446212] #1989 FAULT           day 20810 08:02:14 up=2418s cls=254 conf=0 val=1 T=31.67C RH=73%
+[2446224] #1988 STATE           day 20810 07:40:16 up=1099s cls=0 conf=880 val=0 T=30.99C RH=75%
+[2446232] #1987 LID_UNSCHEDULED day 20810 07:40:14 up=1097s cls=1 conf=622 val=460 T=30.99C RH=75%
+[2446245] #1986 STATE           day 20810 07:40:14 up=1097s cls=1 conf=622 val=0 T=30.99C RH=75%
+[2446253] #1985 KNOCK           day 20810 07:40:11 up=1094s cls=3 conf=992 val=0 T=30.98C RH=75%
+[2446265] #1984 STATE           day 20810 07:40:11 up=1094s cls=3 conf=992 val=0 T=30.98C RH=75%
+[2446274] #1983 STATE           day 20810 07:40:00 up=1083s cls=0 conf=482 val=0 T=31.02C RH=75%
+[2446292] #1982 KNOCK           day 20810 07:39:55 up=1078s cls=3 conf=998 val=0 T=31.05C RH=75%
+[2446304] (10 records from flash, newest first; region 0x7C0000, 256 KB)
