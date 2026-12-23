@@ -53,15 +53,15 @@ window logs the dose, and a `LID_OPEN` within 4 h of a logged dose triggers the 
 ### 1.4 Block diagram
 
 ```
-          +-------------------------------- RT-Spark (STM32F407ZGT6, 168 MHz, FreeRTOS) ------------------------------+
- lid  --> | ICM20608 (I2C2) --+                                                                                       |
- motion   | AP3216C  (I2C2) --+--> sensor task 50 Hz --> window ring --> infer task: features -> MLP / baseline       |
- light/   |                                                      |          -> smoothing -> dose logic (RTC schedule)|
- hand     | AHT10 (I2C3) --> env task (storage check, reminders) |                     |             |                |
-          | RTC (LSE) + backup registers (dose times)            v                     v             v                |
+          +--------------------------------- RT-Spark (STM32F407ZGT6, 168 MHz, FreeRTOS) ---------------------------------+
+ lid  --> | ICM20608 (I2C2) --+                                                                                           |
+ motion   | AP3216C  (I2C2) --+--> sensor task 50 Hz --> window ring --> infer task: features -> MLP / baseline           |
+ light/   |                                                      |          -> smoothing -> dose logic (RTC schedule)     |
+ hand     | AHT10 (I2C3) --> env task (storage check, reminders) |                     |             |                    |
+          | RTC (LSE) + backup registers (dose times)            v                     v             v                    |
  user --> | 4 keys, IR receiver --------------------------> ui task: LCD, RGB matrix, LEDs, buzzer   logger task -> W25Q  |
-          | console (USART1) <-> PC tools (capture, trials, evidence)                               net task -> RW007  |
-          +---------------------------------------------------------------------------------------------------- Wi-Fi -+
+          | console (USART1) <-> PC tools (capture, trials, evidence)                               net task -> RW007     |
+          +------------------------------------------------------------------------------------------------------- Wi-Fi -+
 ```
 
 ### 1.5 Component-to-function matrix
@@ -125,7 +125,7 @@ The targets were set before testing. The last column is the measured result (sec
 
 | Item | Value |
 |---|---|
-| Board | RT-Thread RT-Spark (星火 1 号), revision ______, STM32F407ZGT6 (1 MB flash, 128 KB SRAM + 64 KB CCM) |
+| Board | RT-Thread RT-Spark (星火 1 号), revision not recorded (no marking seen on the front), STM32F407ZGT6 (1 MB flash, 128 KB SRAM + 64 KB CCM) |
 | Clock | HSE 8 MHz -> PLL M4 N168 P2 Q7: 168 MHz SYSCLK, 42/84 MHz APB1/APB2, 48 MHz SDIO; LSE 32.768 kHz RTC. If the HSE does not start, the firmware falls back to the HSI with the same 168 MHz |
 | PlatformIO | Core 6.2.0, `platform = ststm32@20.0.0`, `framework = stm32cube`, `board = rt_spark` (custom manifest `boards/rt_spark.json`) |
 | Compiler | arm-none-eabi-gcc 7.2.1 20170904 (from `bench`), `-O2`, FPU fpv4-sp-d16 hard-float |
@@ -304,6 +304,7 @@ Baseline confusion matrix:
 | **KNOCKED** | 0 | 7 | 0 | 23 |
 
 **Discussion.**
+
 - The MLP beats the baseline by 10.6 points of accuracy and 0.115 macro-F1. The biggest gain is in
   `LID_OPEN` (+0.235 recall). One tilt threshold doesn't seem to be enough there.
 - The main MLP error is `LID_OPEN` read as `RESTING` (7 of 34 windows). This is probably because the test
@@ -350,8 +351,9 @@ Measured on the board (`tasks`, 37 s after boot; `docs/evidence/bench_selftest_m
 | IDLE | 432 B | 71.0 % |
 
 The sensor task's 23 % is mostly the bit-banged I2C (about 1.5 ms per IMU read every 20 ms). Every
-application task keeps more than 1.5 KB of unused stack; the kernel's timer and idle tasks keep 884 B
-and 432 B.
+application task kept more than 1.5 KB of unused stack here. After about 15 minutes of running, the
+lowest was the env task with 1,488 B (`docs/evidence/tasks-later.log`). The kernel's timer and idle tasks
+keep 884 B and 432 B.
 
 ### 4.2 Synchronisation and interrupts
 
@@ -410,7 +412,7 @@ At run time (`mem`): FreeRTOS heap free 16,816 B; minimum ever free 16,816 B.
 |---|---|---|
 | T1 product trials | `tools/trials.py`, 20 per state, live on the board, data never used in training | below (5.1) |
 | T2 inference latency | `bench 100` (100 runs on the stored test windows) + live `stats` | features median 443 us / p95 446 us; MLP 52.9 / 55.8 us; **features+MLP median 496 us, p95 499 us**. Live: 503 us median; sample-to-output 17.5 ms |
-| T3 footprint | `mem`, `tasks` | 4.4: flash 18.2 %, SRAM 62.7 %, heap minimum 16,816 B; every application task has > 1.5 KB of stack free |
+| T3 footprint | `mem`, `tasks` | 4.4: flash 18.2 %, SRAM 62.7 %, heap minimum 16,816 B; every application task has at least 1,488 B of stack free |
 | T4 15-minute soak | `tools/evidence.py soak --minutes 15`, box untouched | **passed**: 0 resets, 0 late periods, 0 sensor read failures, 0 rejected windows; 1,812 windows classified; heap minimum unchanged (16,816 B). No state change or alert. The tool's summary counts 1 alert, but that line was buffered from handling the box before the soak: the board's flash log has no event between 07:40:16 and the end of the soak, which started at 07:41:04. Keys were not tested |
 | T5 offline | `tools/evidence.py offline --minutes 5` | inference continued for the full 5 min: 301 logged predictions, all `RESTING` (box untouched), 0 late periods, 0 rejected windows. Reconnection was not tested, because no network was configured |
 | T6 controlled failures | `tools/evidence.py fault imu`, `als`, `flash`, `hang` (injected in software, box at rest) | **IMU**: first window rejected 0.4 s after injection, no new predictions for the 21.5 s fault (47 windows rejected), valid windows 2.3 s after clearing. The console kept responding and showed `IMU FAIL`, but also still showed the last state without marking it as old. **Light/proximity**: marked invalid after 1.0 s, source switched to the baseline, readings restored on clearing. **Flash**: logging switched to RAM and back; the record written during the fault (#1994) is missing from the flash log afterwards. **Hang**: the watchdog reset the board; it booted with `reset cause: watchdog (IWDG)`, kept its clock and resumed classifying |
@@ -442,8 +444,8 @@ reasons:
    once a second (48-59 impacts per 70 s). Many training windows had more than one impact. A trial has
    one gentle knock, and 15 of 20 knock trials gave no report. The lid trials were also different: one
    quick open and close instead of 70 s of use.
-2. **The knock rule reacts too easily.** The firmware reports `KNOCKED` after one window with confidence
-   >= 0.6. The other states need 2 of 3 windows. Lid and carry actions were reported as `KNOCKED` 8 times
+2. **The knock rule reacts too easily.** The firmware reports `KNOCKED` after one window with
+   confidence >= 0.6. The other states need 2 of 3 windows. Lid and carry actions were reported as `KNOCKED` 8 times
    (4 lid trials and 4 carry trials).
 3. **The delay and the scoring tool.** A state needs 2 of the last 3 windows (hop 0.5 s, window 2 s). A
    short action may end before that. The tool also only sees a change of state. If the board was still

@@ -1,0 +1,28 @@
+[ 884730] > status
+[ 884732] DoseBox lab4-1.0  mode RUN  uptime 884 s  reset cause: watchdog (IWDG)
+[ 884739] model mlp16-1f2ed746
+[ 884745] state RESTING (raw RESTING, baseline RESTING, source MLP)  p=[0.84 0.03 0.12 0.02]
+[ 884753] IMU ok acc [-0.027 -0.050 1.023] g gyro [0.003 -0.001 -0.001] rad/s | light 8.4 lux prox 0 | 32.18 C 72.8 %RH
+[ 884775] RTC 2026-12-23 08:19:25 (LSE, set)  flash ok  log flash  microSD none
+[ 884792] network: state 0, published 0, dropped 0, faults 0x0, muted 0
+[ 884798] dose: No dose times set
+[ 887774] > tasks
+[ 887776] task         prio state    stack_free    cpu%
+[ 887791] console        22 run          1952 B   0.65
+[ 887796] IDLE            0 ready         432 B  71.41
+[ 887804] logger         20 blocked      2224 B   0.07
+[ 887809] ui             33 blocked      2392 B   4.48
+[ 887814] net            18 blocked      5328 B   0.00
+[ 887819] tcpip          40 blocked      1860 B   0.01
+[ 887827] env            26 blocked      1488 B   0.05
+[ 887832] infer          41 blocked      1584 B   0.11
+[ 887837] sensor         45 blocked      1672 B  23.23
+[ 887845] wifi_handle    32 blocked      1836 B   0.00
+[ 887850] Tmr Svc         2 blocked       884 B   0.00
+[ 887855] wifi_xfer      40 susp         1796 B   0.00
+[ 887863] (cpu% since the previous 'tasks' call; first call: since boot)
+[ 890825] > mem
+[ 890826] flash used 191256 B of 1048576 (18.2 %)
+[ 890831] SRAM .data 600 B + .bss 81632 B = 82232 B of 131072 (rest: MSP stack + newlib heap)
+[ 890839] CCM  FreeRTOS heap 57344 B: free now 16816 B, minimum ever 16816 B
+[ 890849] model: 340 parameters, 1488 B in flash (weights, biases, standardisation); self-test windows 25600 B
