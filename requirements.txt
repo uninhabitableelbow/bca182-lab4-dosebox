@@ -1,0 +1,5 @@
+# ml/ and tools/ (tested with Python 3.12)
+numpy>=2.0
+scikit-learn>=1.5
+pyserial>=3.5
+platformio>=6.1

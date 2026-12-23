@@ -1,0 +1,12 @@
+# PlatformIO / editors
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+# Local Wi-Fi credentials (template: firmware/App/Inc/wifi_config.h.example)
+firmware/App/Inc/wifi_config.h
+# CubeMX scratch output
+MXTmpFiles/
+*_save
+# Synthetic smoke-test recordings: regenerate with  python ml/synth.py --out ml/synthetic_data
+ml/synthetic_data/
