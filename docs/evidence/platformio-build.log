@@ -1,0 +1,222 @@
+Built 2026-12-23 08:12:41
+$ pio run -e rt_spark
+Processing rt_spark (platform: ststm32@20.0.0; board: rt_spark; framework: stm32cube)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/ststm32/rt_spark.html
+PLATFORM: ST STM32 (20.0.0) > RT-Thread RT-Spark (STM32F407ZGT6, 8 MHz HSE, 32.768 kHz LSE)
+HARDWARE: STM32F407ZGT6 168MHz, 128KB RAM, 1MB Flash
+DEBUG: Current (stlink) On-board (stlink)
+PACKAGES: 
+ - framework-stm32cubef4 @ 1.28.3 
+ - tool-ldscripts-ststm32 @ 0.3.0 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 60 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_adc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_adc_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_can.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_cec.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_cortex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_crc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_cryp.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_cryp_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dac.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dac_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dcmi.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dcmi_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dfsdm.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dma.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dma2d.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dma_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_dsi.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_eth.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_exti.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_flash.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_flash_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_flash_ramfunc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_fmpi2c.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_fmpi2c_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_fmpsmbus.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_fmpsmbus_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_gpio.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_hash.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_hash_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_hcd.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_i2c.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_i2c_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_i2s.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_i2s_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_irda.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_iwdg.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_lptim.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_ltdc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_ltdc_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_mmc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_nand.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_nor.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_pccard.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_pcd.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_pcd_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_pwr.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_pwr_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_qspi.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_rcc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_rcc_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_rng.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_rtc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_rtc_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_sai.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_sai_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_sd.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_sdram.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_smartcard.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_smbus.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_spdifrx.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_spi.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_sram.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_tim.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_tim_ex.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_uart.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_usart.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_hal_wwdg.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_adc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_crc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_dac.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_dma.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_dma2d.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_exti.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_fmc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_fmpi2c.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_fsmc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_gpio.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_i2c.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_lptim.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_pwr.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_rcc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_rng.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_rtc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_sdmmc.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_spi.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_tim.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_usart.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_usb.o
+Compiling <build>\rt_spark\FrameworkHALDriver\Src\stm32f4xx_ll_utils.o
+Compiling <build>\rt_spark\src\App\Model\classifier.o
+Compiling <build>\rt_spark\src\App\Model\features.o
+Compiling <build>\rt_spark\src\App\Src\Driver_WiFi_RW007.o
+Compiling <build>\rt_spark\src\App\Src\aht10.o
+Compiling <build>\rt_spark\src\App\Src\ap3216c.o
+Compiling <build>\rt_spark\src\App\Src\app.o
+Compiling <build>\rt_spark\src\App\Src\app_log.o
+Compiling <build>\rt_spark\src\App\Src\bsp.o
+Compiling <build>\rt_spark\src\App\Src\dose.o
+Compiling <build>\rt_spark\src\App\Src\eventlog.o
+Compiling <build>\rt_spark\src\App\Src\icm20608.o
+Compiling <build>\rt_spark\src\App\Src\imu_convert.o
+Compiling <build>\rt_spark\src\App\Src\ir_nec.o
+Compiling <build>\rt_spark\src\App\Src\lcd_st7789.o
+Compiling <build>\rt_spark\src\App\Src\mqtt_link.o
+Compiling <build>\rt_spark\src\App\Src\rtc_clock.o
+Compiling <build>\rt_spark\src\App\Src\rw007.o
+Compiling <build>\rt_spark\src\App\Src\sdcard.o
+Compiling <build>\rt_spark\src\App\Src\soft_i2c.o
+Compiling <build>\rt_spark\src\App\Src\spi_bus.o
+Compiling <build>\rt_spark\src\App\Src\stats.o
+Compiling <build>\rt_spark\src\App\Src\task_console.o
+Compiling <build>\rt_spark\src\App\Src\task_env.o
+Compiling <build>\rt_spark\src\App\Src\task_infer.o
+Compiling <build>\rt_spark\src\App\Src\task_net.o
+Compiling <build>\rt_spark\src\App\Src\task_sensor.o
+Compiling <build>\rt_spark\src\App\Src\task_ui.o
+Compiling <build>\rt_spark\src\App\Src\w25q.o
+Compiling <build>\rt_spark\src\App\Src\wifi_netif.o
+Compiling <build>\rt_spark\src\App\Src\ws2812.o
+Compiling <build>\rt_spark\src\Core\Src\freertos.o
+Compiling <build>\rt_spark\src\Core\Src\gpio.o
+Compiling <build>\rt_spark\src\Core\Src\main.o
+Compiling <build>\rt_spark\src\Core\Src\spi.o
+Compiling <build>\rt_spark\src\Core\Src\stm32f4xx_hal_msp.o
+Compiling <build>\rt_spark\src\Core\Src\stm32f4xx_hal_timebase_tim.o
+Compiling <build>\rt_spark\src\Core\Src\stm32f4xx_it.o
+Compiling <build>\rt_spark\src\Core\Src\syscalls.o
+Compiling <build>\rt_spark\src\Core\Src\sysmem.o
+Compiling <build>\rt_spark\src\Core\Src\system_stm32f4xx.o
+Compiling <build>\rt_spark\src\Core\Src\usart.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\croutine.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\event_groups.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\list.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM4F\port.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\queue.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\tasks.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\FreeRTOS\Source\timers.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\api_lib.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\api_msg.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\err.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\if_api.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\netbuf.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\netdb.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\netifapi.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\sockets.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\api\tcpip.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\altcp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\altcp_alloc.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\altcp_tcp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\def.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\dns.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\inet_chksum.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\init.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ip.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\autoip.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\dhcp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\etharp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\icmp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\igmp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\ip4.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\ip4_addr.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\ipv4\ip4_frag.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\mem.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\memp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\netif.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\pbuf.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\raw.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\stats.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\sys.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\tcp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\tcp_in.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\tcp_out.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\timeouts.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\core\udp.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\src\netif\ethernet.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\LwIP\system\OS\sys_arch.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\coreMQTT\source\core_mqtt.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\coreMQTT\source\core_mqtt_prop_deserializer.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\coreMQTT\source\core_mqtt_prop_serializer.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\coreMQTT\source\core_mqtt_serializer.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\coreMQTT\source\core_mqtt_serializer_private.o
+Compiling <build>\rt_spark\src\Middlewares\Third_Party\coreMQTT\source\core_mqtt_state.o
+Compiling <build>\rt_spark\src\startup_stm32f407xx.o
+Linking <build>\rt_spark\firmware.elf
+Memory region         Used Size  Region Size  %age Used
+             RAM:       83768 B       128 KB     63.91%
+          CCMRAM:       57360 B        64 KB     87.52%
+           FLASH:      191256 B         1 MB     18.24%
+Checking size <build>\rt_spark\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [======    ]  62.7% (used 82232 bytes from 131072 bytes)
+Flash: [==        ]  18.2% (used 190840 bytes from 1048576 bytes)
+Building <build>\rt_spark\firmware.bin
+========================= [SUCCESS] Took 29.74 seconds =========================
+
+Environment    Status    Duration
+-------------  --------  ------------
+rt_spark       SUCCESS   00:00:29.741
+========================= 1 succeeded in 00:00:29.741 =========================
