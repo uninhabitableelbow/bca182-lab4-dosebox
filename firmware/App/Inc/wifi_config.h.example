@@ -1,0 +1,17 @@
+/*
+ * wifi_config.h - network settings (OPTIONAL: without this file the firmware runs fully offline
+ * and the Wi-Fi module is only checked in the diagnostics).
+ *
+ * Copy this file to wifi_config.h (same folder) and fill in your values.
+ * wifi_config.h is listed in .gitignore so the password is never committed.
+ */
+#ifndef WIFI_CONFIG_H
+#define WIFI_CONFIG_H
+
+#define WIFI_SSID        "your-ssid"        /* 2.4 GHz, WPA2-Personal (the RW007 has no 5 GHz) */
+#define WIFI_PASSWORD    "your-password"
+#define MQTT_BROKER_IP   "192.168.0.10"     /* PC running Mosquitto (e.g. the Lab 3 broker) */
+#define MQTT_BROKER_PORT 1883
+#define DEVICE_NAME      "dosebox-01"       /* topic bca182/dosebox/<name>/event */
+
+#endif /* WIFI_CONFIG_H */
